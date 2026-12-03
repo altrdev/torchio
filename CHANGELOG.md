@@ -2,7 +2,10 @@
 
 All notable changes to this project are documented here. The GitHub release of each version uses the matching section.
 
-## Unreleased
+## 4.6.3 - 2026-12-03
+
+### Changed
+- The dependencies are updated (`ureq` 3.5.2, `sha2` 0.11.2), and the image is built with Rust 1.100.
 
 ### Documentation
 - The home of the site declares its name (`torchio`) for search engines, so that the result does not show the name of `altr.dev` above it.
